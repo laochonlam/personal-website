@@ -34,12 +34,13 @@ Professor [Wenfei Wu](https://wenfei-wu.github.io/){:target="_blank"}. -->
 
 {% include selected-publications.md %}
 
-Services
+Academic Service
 ======
+* SOSP'27 Program Committee (light)
 * MLSys'27 Program Committee
-* IEEE Transactions on Services Computing (TSC) reviewer since 2024
-* IEEE/ACM Transactions on Networking (TON) reviewer since 2021
-* NSDI'22 external reviewer
+<!-- * NSDI'22 external reviewer -->
+* IEEE TSC reviewer since 2024
+* IEEE/ACM TON reviewer since 2021
     
 Links
 ======
