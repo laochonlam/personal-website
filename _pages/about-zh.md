@@ -15,6 +15,6 @@ author_profile: true
 
 ---
 
-我来自澳门！我于 2026 年在哈佛大学获得计算机科学博士学位，师从 [Minlan Yu](http://minlanyu.seas.harvard.edu/){:target="_blank"} 教授和 [Aditya Akella](http://pages.cs.wisc.edu/~akella/){:target="_blank"} 教授。博士毕业后，我曾在阿里巴巴美国和加州大学伯克利分校 SkyLab 短期工作和交流。
+我来自澳门！我于 2026 年在哈佛大学获得计算机科学博士学位，师从 [Minlan Yu](http://minlanyu.seas.harvard.edu/){:target="_blank"} 教授和 [Aditya Akella](http://pages.cs.wisc.edu/~akella/){:target="_blank"} 教授。博士毕业后，我曾在阿里巴巴美国和加州大学伯克利分校 SkyLab 工作和交流。
 
 我于 2025 年获 [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/){:target="_blank"}。相关研究获 NSDI 2021 最佳论文奖，合作研究获 ASPLOS 2023 杰出论文奖。[代表论文见英文首页](/#selected-publications)。
