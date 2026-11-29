@@ -33,11 +33,11 @@
 
 ### <font color="#6788e8">Datacenter Networking</font>
 
-- **<font color="#7b6f9e">[In Submission]</font> RDMA NIC Multipathing with Google**  
-  _<u>ChonLam Lao</u> et al._
-
 - **<font color="#7b6f9e">[NSDI 25]</font> eTran: Extensible Kernel Transport with eBPF**  
   _Zhongjie Chen, Qingkai Meng, <u>ChonLam Lao</u>, Yifan Liu, Fengyuan Ren, Minlan Yu, Yang Zhou_. [[link](https://www.usenix.org/conference/nsdi25/presentation/chen-zhongjie)]
 
 - **<font color="#7b6f9e">[SIGCOMM 25]</font> Astral: A Datacenter Infrastructure for Large Language Model Training at Scale**  
   _Qingkai Meng, Hao Zheng, Zhenhui Zhang, <u>ChonLam Lao</u> et al._ [[link](https://dl.acm.org/doi/10.1145/3718958.3750521)]
+
+- **<font color="#7b6f9e">[Unpublished]</font> RDMA NIC Multipathing with Google**  
+  _<u>ChonLam Lao</u>_
