@@ -1,13 +1,13 @@
 ### <font color="#6788e8">Reliable and Efficient ML Training and Inference Systems</font>
 
 - **<font color="#7b6f9e">[SOSP 26]</font> A Few GPUs, A Whole Lotta Scale: Faithful LLM Training Emulation with PrismLLM**<br>
-  _Shaoke Xi*, <u>ChonLam Lao*</u>, Boyi Jia*, Jiaqi Gao*, Zhipeng Zhang, Jiamin Cao, Brian Sutioso, Erci Xu, Minlan Yu, Kui Ren, Yong Li, Zhengping Qian, Ennan Zhai, Jingren Zhou_. [[arXiv](https://arxiv.org/pdf/2605.15617)] (*co-first authors)
+  _Shaoke Xi*, <u>ChonLam Lao*</u>, Boyi Jia*, Jiaqi Gao*, Zhipeng Zhang, Jiamin Cao, Brian Sutioso, Erci Xu, Minlan Yu, Kui Ren, Yong Li, Zhengping Qian, Ennan Zhai, Jingren Zhou_. [[PDF](https://dl.acm.org/doi/pdf/10.1145/3830418.3843852)] (*co-first authors)
 
 - **<font color="#7b6f9e">[OSDI 26]</font> TrainMover: An Interruption-Resilient and Reliable ML Training Runtime**<br>
-  _<u>ChonLam Lao</u>, Jiaqi Gao, Jiamin Cao, Zhipeng Zhang, Pengcheng Zhang, Jiangfei Duan, Zhilong Zheng, Yu Guan, Yichi Xu, Yong Li, Zhengping Qian, Aditya Akella, Minlan Yu, Ennan Zhai, Dennis Cai, Jingren Zhou_. [[arXiv](https://www.arxiv.org/abs/2412.12636)]
+  _<u>ChonLam Lao</u>, Jiaqi Gao, Jiamin Cao, Zhipeng Zhang, Pengcheng Zhang, Jiangfei Duan, Zhilong Zheng, Yu Guan, Yichi Xu, Yong Li, Zhengping Qian, Aditya Akella, Minlan Yu, Ennan Zhai, Dennis Cai, Jingren Zhou_. [[PDF](https://www.usenix.org/system/files/osdi26-lao.pdf)]
 
 - **<font color="#7b6f9e">[OSDI 26]</font> UCCL: An Extensible Software Transport Layer for GPU Networking**<br>
-  _Yang Zhou, Zhongjie Chen, Ziming Mao, <u>ChonLam Lao</u>, Shuo Yang, Pravein Govindan Kannan, Jiaqi Gao, Yilong Zhao, Yongji Wu, Kaichao You, Fengyuan Ren, Zhiying Xu, Costin Raiciu, Ion Stoica_. [[arXiv](https://arxiv.org/abs/2504.17307)]
+  _Yang Zhou, Zhongjie Chen, Ziming Mao, <u>ChonLam Lao</u>, Shuo Yang, Pravein Govindan Kannan, Jiaqi Gao, Yilong Zhao, Yongji Wu, Kaichao You, Fengyuan Ren, Zhiying Xu, Costin Raiciu, Ion Stoica_. [[PDF](https://www.usenix.org/system/files/osdi26-zhou-yang.pdf)]
 
 ### <font color="#6788e8">Datacenter Networking</font>
 
