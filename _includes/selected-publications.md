@@ -35,3 +35,19 @@
 
 - **<font color="#7b6f9e">[NSDI 21]</font> ATP: In-network Aggregation for Multi-tenant Learning**<br>
   _<u>ChonLam Lao</u>, Yanfang Le, Kshiteej Mahajan, Yixi Chen, Wenfei Wu, Aditya Akella, Michael Swift_. [[link](https://www.usenix.org/conference/nsdi21/presentation/lao)] <br><font color="red">Best Paper Award</font>
+
+---
+
+### <font color="#6788e8">Preprints</font>
+
+- **<font color="#7b6f9e">[ArXiv 26]</font> IterSim: Rethinking Training Simulation in the Agent Era**<br>
+  _Yanru Li, Ting Sun, Xiaojie Huang, Zeyu Li, Junfeng Lin, Zongle Huang, Xingyi Li, Zhehao Lin, Guangrong He, <u>ChonLam Lao</u>, Mingyu Gao_. [[arXiv](https://arxiv.org/abs/2612.21875)]
+
+- **<font color="#7b6f9e">[ArXiv 26]</font> No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference**<br>
+  _Ting Sun, Yixuan Qiu, Yanru Li, Quzhe Huang, Miaolei Zhang, Guangrong He, Xupeng Miao, <u>ChonLam Lao</u>_. [[arXiv](https://arxiv.org/abs/2612.18018)]
+
+- **<font color="#7b6f9e">[ArXiv 26]</font> CCCL: In-GPU Compression-Coupled Collective Communication**<br>
+  _<u>Chon Lam Lao</u>, Zhiying Xu, Zhuang Wang, Ziming Mao, Delong Meng, Jia Zhen, Jun Wu, Ion Stoica, Yida Wang, Yang Zhou_. [[arXiv](https://arxiv.org/abs/2604.17172v1)]
+
+- **<font color="#7b6f9e">[ArXiv 24]</font> EdgeSight: Enabling Modeless and Cost-Efficient Inference at the Edge**<br>
+  _<u>ChonLam Lao</u>, Jiaqi Gao, Ganesh Ananthanarayanan, Aditya Akella, Minlan Yu_. [[arXiv](https://arxiv.org/abs/2405.19213)]
