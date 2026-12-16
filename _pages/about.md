@@ -29,7 +29,7 @@ Professor [Wenfei Wu](https://wenfei-wu.github.io/){:target="_blank"}. -->
 <!-- _ChonLam Lao is how 劉俊林 is spelled in Macau Cantonese._ -->
  <!--  where my characters are written as 劉俊林! -->
 <br>
-# Selected Publications
+# (Recent) Selected Publications {#selected-publications}
 ---
 
 {% include selected-publications.md %}
